@@ -61,7 +61,7 @@ export default function RootLayout({
 }) {
   return (
     <html
-      lang="hi"
+      lang="en"
       suppressHydrationWarning
       className={`${fraunces.variable} ${geist.variable} ${jakarta.variable} ${inter.variable} ${ebGaramond.variable}`}
     >
